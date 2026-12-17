@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multilingual Helpdesk</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f4f8;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        input, textarea, button {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Multilingual Helpdesk</h2>
+    <p>Submit your support problem below.</p>
+
+    <form action="/submit-ticket" method="post">
+
+        <label>Customer Name</label>
+        <input type="text" name="customer_name" required>
+
+        <label>Email</label>
+        <input type="email" name="customer_email" required>
+
+        <label>Describe Your Problem</label>
+        <textarea name="message" rows="5" required></textarea>
+
+        <button type="submit">Submit Ticket</button>
+
+    </form>
+</div>
+
+</body>
+</html>

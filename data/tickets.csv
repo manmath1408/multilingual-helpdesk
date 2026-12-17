@@ -1,0 +1,601 @@
+﻿ticket_id,customer_name,customer_email,message,language,category,priority,status
+1,Priya,customer1@example.com,My refund has not arrived yet.,English,Billing,Medium,Open
+2,Arjun,customer2@example.com,My payment failed. Please help me.,English,Billing,Medium,Open
+3,Sneha,customer3@example.com,My payment failed. Please help me.,English,Billing,Medium,Open
+4,Priya,customer4@example.com,My payment failed. Please help me.,English,Billing,Medium,Open
+5,Priya,customer5@example.com,My refund has not arrived yet.,English,Billing,Medium,Open
+6,Ravi,customer6@example.com,My refund has not arrived yet.,English,Billing,Medium,Open
+7,Rahul,customer7@example.com,My payment failed. Please help me.,English,Billing,Medium,Open
+8,Sneha,customer8@example.com,My payment failed. Please help me.,English,Billing,Medium,Open
+9,Rahul,customer9@example.com,My payment failed. Please help me.,English,Billing,Medium,Open
+10,Sneha,customer10@example.com,My refund has not arrived yet.,English,Billing,Medium,Open
+11,Ravi,customer11@example.com,My refund has not arrived yet.,English,Billing,Medium,Open
+12,Ananya,customer12@example.com,My payment failed. Please help me.,English,Billing,Medium,Open
+13,Arjun,customer13@example.com,My refund has not arrived yet.,English,Billing,Medium,Open
+14,Amit,customer14@example.com,My payment failed. Please help me.,English,Billing,Medium,Open
+15,Ravi,customer15@example.com,My refund has not arrived yet.,English,Billing,Medium,Open
+16,Arjun,customer16@example.com,I was charged twice for one order.,English,Billing,Medium,Open
+17,Sneha,customer17@example.com,My payment failed. Please help me.,English,Billing,Medium,Open
+18,Priya,customer18@example.com,I was charged twice for one order.,English,Billing,Medium,Open
+19,Ravi,customer19@example.com,My payment failed. Please help me.,English,Billing,Medium,Open
+20,Neha,customer20@example.com,My payment failed. Please help me.,English,Billing,Medium,Open
+21,Arjun,customer21@example.com,I was charged twice for one order.,English,Billing,Medium,Open
+22,Ananya,customer22@example.com,My payment failed. Please help me.,English,Billing,Medium,Open
+23,Priya,customer23@example.com,My refund has not arrived yet.,English,Billing,Medium,Open
+24,Priya,customer24@example.com,I was charged twice for one order.,English,Billing,Medium,Open
+25,Arjun,customer25@example.com,The website is not loading.,English,Technical,Medium,Open
+26,Neha,customer26@example.com,The website is not loading.,English,Technical,Medium,Open
+27,Sneha,customer27@example.com,The website is not loading.,English,Technical,Medium,Open
+28,Priya,customer28@example.com,The website is not loading.,English,Technical,Medium,Open
+29,Sneha,customer29@example.com,The application keeps crashing.,English,Technical,Medium,Open
+30,Priya,customer30@example.com,I cannot upload my document.,English,Technical,Medium,Open
+31,Priya,customer31@example.com,The application keeps crashing.,English,Technical,Medium,Open
+32,Arjun,customer32@example.com,I cannot upload my document.,English,Technical,Medium,Open
+33,Neha,customer33@example.com,I cannot upload my document.,English,Technical,Medium,Open
+34,Neha,customer34@example.com,The application keeps crashing.,English,Technical,Medium,Open
+35,Sneha,customer35@example.com,I cannot upload my document.,English,Technical,Medium,Open
+36,Arjun,customer36@example.com,The website is not loading.,English,Technical,Medium,Open
+37,Priya,customer37@example.com,The website is not loading.,English,Technical,Medium,Open
+38,Amit,customer38@example.com,The website is not loading.,English,Technical,Medium,Open
+39,Sneha,customer39@example.com,The website is not loading.,English,Technical,Medium,Open
+40,Ananya,customer40@example.com,The application keeps crashing.,English,Technical,Medium,Open
+41,Arjun,customer41@example.com,I cannot upload my document.,English,Technical,Medium,Open
+42,Sneha,customer42@example.com,The website is not loading.,English,Technical,Medium,Open
+43,Neha,customer43@example.com,The website is not loading.,English,Technical,Medium,Open
+44,Sneha,customer44@example.com,The application keeps crashing.,English,Technical,Medium,Open
+45,Neha,customer45@example.com,The application keeps crashing.,English,Technical,Medium,Open
+46,Arjun,customer46@example.com,I cannot upload my document.,English,Technical,Medium,Open
+47,Sneha,customer47@example.com,The application keeps crashing.,English,Technical,Medium,Open
+48,Neha,customer48@example.com,The website is not loading.,English,Technical,Medium,Open
+49,Ananya,customer49@example.com,I cannot log in to my account.,English,Account,Medium,Open
+50,Ananya,customer50@example.com,I forgot my password.,English,Account,Medium,Open
+51,Arjun,customer51@example.com,I cannot log in to my account.,English,Account,Medium,Open
+52,Sneha,customer52@example.com,I cannot log in to my account.,English,Account,Medium,Open
+53,Arjun,customer53@example.com,I am not receiving my OTP.,English,Account,Medium,Open
+54,Ravi,customer54@example.com,I am not receiving my OTP.,English,Account,Medium,Open
+55,Ravi,customer55@example.com,I am not receiving my OTP.,English,Account,Medium,Open
+56,Sneha,customer56@example.com,I forgot my password.,English,Account,Medium,Open
+57,Ananya,customer57@example.com,I cannot log in to my account.,English,Account,Medium,Open
+58,Rahul,customer58@example.com,I cannot log in to my account.,English,Account,Medium,Open
+59,Amit,customer59@example.com,I cannot log in to my account.,English,Account,Medium,Open
+60,Amit,customer60@example.com,I am not receiving my OTP.,English,Account,Medium,Open
+61,Ravi,customer61@example.com,I am not receiving my OTP.,English,Account,Medium,Open
+62,Priya,customer62@example.com,I am not receiving my OTP.,English,Account,Medium,Open
+63,Ravi,customer63@example.com,I forgot my password.,English,Account,Medium,Open
+64,Ananya,customer64@example.com,I am not receiving my OTP.,English,Account,Medium,Open
+65,Arjun,customer65@example.com,I am not receiving my OTP.,English,Account,Medium,Open
+66,Rahul,customer66@example.com,I am not receiving my OTP.,English,Account,Medium,Open
+67,Priya,customer67@example.com,I am not receiving my OTP.,English,Account,Medium,Open
+68,Arjun,customer68@example.com,I am not receiving my OTP.,English,Account,Medium,Open
+69,Neha,customer69@example.com,I am not receiving my OTP.,English,Account,Medium,Open
+70,Arjun,customer70@example.com,I cannot log in to my account.,English,Account,Medium,Open
+71,Amit,customer71@example.com,I forgot my password.,English,Account,Medium,Open
+72,Rahul,customer72@example.com,I forgot my password.,English,Account,Medium,Open
+73,Arjun,customer73@example.com,My account may have been hacked.,English,Security,High,Open
+74,Amit,customer74@example.com,My account may have been hacked.,English,Security,High,Open
+75,Priya,customer75@example.com,My account may have been hacked.,English,Security,High,Open
+76,Arjun,customer76@example.com,My account may have been hacked.,English,Security,High,Open
+77,Sneha,customer77@example.com,My account may have been hacked.,English,Security,High,Open
+78,Neha,customer78@example.com,Someone accessed my account without permission.,English,Security,High,Open
+79,Rahul,customer79@example.com,Someone accessed my account without permission.,English,Security,High,Open
+80,Neha,customer80@example.com,My account may have been hacked.,English,Security,High,Open
+81,Rahul,customer81@example.com,I noticed a suspicious login.,English,Security,High,Open
+82,Neha,customer82@example.com,Someone accessed my account without permission.,English,Security,High,Open
+83,Sneha,customer83@example.com,I noticed a suspicious login.,English,Security,High,Open
+84,Sneha,customer84@example.com,Someone accessed my account without permission.,English,Security,High,Open
+85,Priya,customer85@example.com,My account may have been hacked.,English,Security,High,Open
+86,Ananya,customer86@example.com,Someone accessed my account without permission.,English,Security,High,Open
+87,Amit,customer87@example.com,Someone accessed my account without permission.,English,Security,High,Open
+88,Ananya,customer88@example.com,Someone accessed my account without permission.,English,Security,High,Open
+89,Amit,customer89@example.com,My account may have been hacked.,English,Security,High,Open
+90,Ravi,customer90@example.com,I noticed a suspicious login.,English,Security,High,Open
+91,Sneha,customer91@example.com,Someone accessed my account without permission.,English,Security,High,Open
+92,Arjun,customer92@example.com,My account may have been hacked.,English,Security,High,Open
+93,Neha,customer93@example.com,I noticed a suspicious login.,English,Security,High,Open
+94,Ananya,customer94@example.com,I noticed a suspicious login.,English,Security,High,Open
+95,Sneha,customer95@example.com,Someone accessed my account without permission.,English,Security,High,Open
+96,Priya,customer96@example.com,Someone accessed my account without permission.,English,Security,High,Open
+97,Rahul,customer97@example.com,Please update me about my request.,English,Other,Low,Open
+98,Sneha,customer98@example.com,I have a general question.,English,Other,Low,Open
+99,Sneha,customer99@example.com,I have a general question.,English,Other,Low,Open
+100,Priya,customer100@example.com,I need help with my service request.,English,Other,Low,Open
+101,Rahul,customer101@example.com,I have a general question.,English,Other,Low,Open
+102,Priya,customer102@example.com,I need help with my service request.,English,Other,Low,Open
+103,Neha,customer103@example.com,I need help with my service request.,English,Other,Low,Open
+104,Sneha,customer104@example.com,I need help with my service request.,English,Other,Low,Open
+105,Ananya,customer105@example.com,Please update me about my request.,English,Other,Low,Open
+106,Amit,customer106@example.com,I need help with my service request.,English,Other,Low,Open
+107,Ananya,customer107@example.com,I have a general question.,English,Other,Low,Open
+108,Ananya,customer108@example.com,I need help with my service request.,English,Other,Low,Open
+109,Sneha,customer109@example.com,Please update me about my request.,English,Other,Low,Open
+110,Priya,customer110@example.com,I need help with my service request.,English,Other,Low,Open
+111,Ravi,customer111@example.com,I have a general question.,English,Other,Low,Open
+112,Ravi,customer112@example.com,Please update me about my request.,English,Other,Low,Open
+113,Ananya,customer113@example.com,Please update me about my request.,English,Other,Low,Open
+114,Rahul,customer114@example.com,I have a general question.,English,Other,Low,Open
+115,Priya,customer115@example.com,I have a general question.,English,Other,Low,Open
+116,Ravi,customer116@example.com,I need help with my service request.,English,Other,Low,Open
+117,Neha,customer117@example.com,I have a general question.,English,Other,Low,Open
+118,Sneha,customer118@example.com,I need help with my service request.,English,Other,Low,Open
+119,Sneha,customer119@example.com,I need help with my service request.,English,Other,Low,Open
+120,Ananya,customer120@example.com,I have a general question.,English,Other,Low,Open
+121,Ravi,customer121@example.com,मेरा पेमेंट फेल हो गया है। कृपया मदद करें।,Hindi,Billing,Medium,Open
+122,Arjun,customer122@example.com,मेरा पेमेंट फेल हो गया है। कृपया मदद करें।,Hindi,Billing,Medium,Open
+123,Sneha,customer123@example.com,मेरे खाते से दो बार पैसे कट गए।,Hindi,Billing,Medium,Open
+124,Ananya,customer124@example.com,मेरा पेमेंट फेल हो गया है। कृपया मदद करें।,Hindi,Billing,Medium,Open
+125,Priya,customer125@example.com,मेरा रिफंड अभी तक नहीं आया।,Hindi,Billing,Medium,Open
+126,Rahul,customer126@example.com,मेरा पेमेंट फेल हो गया है। कृपया मदद करें।,Hindi,Billing,Medium,Open
+127,Sneha,customer127@example.com,मेरा पेमेंट फेल हो गया है। कृपया मदद करें।,Hindi,Billing,Medium,Open
+128,Ravi,customer128@example.com,मेरा पेमेंट फेल हो गया है। कृपया मदद करें।,Hindi,Billing,Medium,Open
+129,Ananya,customer129@example.com,मेरे खाते से दो बार पैसे कट गए।,Hindi,Billing,Medium,Open
+130,Ravi,customer130@example.com,मेरा पेमेंट फेल हो गया है। कृपया मदद करें।,Hindi,Billing,Medium,Open
+131,Amit,customer131@example.com,मेरा पेमेंट फेल हो गया है। कृपया मदद करें।,Hindi,Billing,Medium,Open
+132,Rahul,customer132@example.com,मेरे खाते से दो बार पैसे कट गए।,Hindi,Billing,Medium,Open
+133,Arjun,customer133@example.com,मेरे खाते से दो बार पैसे कट गए।,Hindi,Billing,Medium,Open
+134,Arjun,customer134@example.com,मेरे खाते से दो बार पैसे कट गए।,Hindi,Billing,Medium,Open
+135,Ananya,customer135@example.com,मेरे खाते से दो बार पैसे कट गए।,Hindi,Billing,Medium,Open
+136,Sneha,customer136@example.com,मेरा पेमेंट फेल हो गया है। कृपया मदद करें।,Hindi,Billing,Medium,Open
+137,Sneha,customer137@example.com,मेरे खाते से दो बार पैसे कट गए।,Hindi,Billing,Medium,Open
+138,Rahul,customer138@example.com,मेरा पेमेंट फेल हो गया है। कृपया मदद करें।,Hindi,Billing,Medium,Open
+139,Neha,customer139@example.com,मेरा रिफंड अभी तक नहीं आया।,Hindi,Billing,Medium,Open
+140,Rahul,customer140@example.com,मेरा पेमेंट फेल हो गया है। कृपया मदद करें।,Hindi,Billing,Medium,Open
+141,Ananya,customer141@example.com,मेरा रिफंड अभी तक नहीं आया।,Hindi,Billing,Medium,Open
+142,Amit,customer142@example.com,मेरा रिफंड अभी तक नहीं आया।,Hindi,Billing,Medium,Open
+143,Priya,customer143@example.com,मेरा पेमेंट फेल हो गया है। कृपया मदद करें।,Hindi,Billing,Medium,Open
+144,Priya,customer144@example.com,मेरा पेमेंट फेल हो गया है। कृपया मदद करें।,Hindi,Billing,Medium,Open
+145,Priya,customer145@example.com,वेबसाइट खुल नहीं रही है।,Hindi,Technical,Medium,Open
+146,Sneha,customer146@example.com,वेबसाइट खुल नहीं रही है।,Hindi,Technical,Medium,Open
+147,Priya,customer147@example.com,मैं अपना दस्तावेज अपलोड नहीं कर पा रहा हूँ।,Hindi,Technical,Medium,Open
+148,Sneha,customer148@example.com,वेबसाइट खुल नहीं रही है।,Hindi,Technical,Medium,Open
+149,Rahul,customer149@example.com,वेबसाइट खुल नहीं रही है।,Hindi,Technical,Medium,Open
+150,Priya,customer150@example.com,वेबसाइट खुल नहीं रही है।,Hindi,Technical,Medium,Open
+151,Neha,customer151@example.com,मैं अपना दस्तावेज अपलोड नहीं कर पा रहा हूँ।,Hindi,Technical,Medium,Open
+152,Sneha,customer152@example.com,मैं अपना दस्तावेज अपलोड नहीं कर पा रहा हूँ।,Hindi,Technical,Medium,Open
+153,Neha,customer153@example.com,वेबसाइट खुल नहीं रही है।,Hindi,Technical,Medium,Open
+154,Arjun,customer154@example.com,ऐप बार बार बंद हो रहा है।,Hindi,Technical,Medium,Open
+155,Amit,customer155@example.com,मैं अपना दस्तावेज अपलोड नहीं कर पा रहा हूँ।,Hindi,Technical,Medium,Open
+156,Arjun,customer156@example.com,वेबसाइट खुल नहीं रही है।,Hindi,Technical,Medium,Open
+157,Neha,customer157@example.com,मैं अपना दस्तावेज अपलोड नहीं कर पा रहा हूँ।,Hindi,Technical,Medium,Open
+158,Rahul,customer158@example.com,ऐप बार बार बंद हो रहा है।,Hindi,Technical,Medium,Open
+159,Priya,customer159@example.com,मैं अपना दस्तावेज अपलोड नहीं कर पा रहा हूँ।,Hindi,Technical,Medium,Open
+160,Sneha,customer160@example.com,ऐप बार बार बंद हो रहा है।,Hindi,Technical,Medium,Open
+161,Arjun,customer161@example.com,वेबसाइट खुल नहीं रही है।,Hindi,Technical,Medium,Open
+162,Neha,customer162@example.com,ऐप बार बार बंद हो रहा है।,Hindi,Technical,Medium,Open
+163,Sneha,customer163@example.com,ऐप बार बार बंद हो रहा है।,Hindi,Technical,Medium,Open
+164,Arjun,customer164@example.com,मैं अपना दस्तावेज अपलोड नहीं कर पा रहा हूँ।,Hindi,Technical,Medium,Open
+165,Ananya,customer165@example.com,ऐप बार बार बंद हो रहा है।,Hindi,Technical,Medium,Open
+166,Arjun,customer166@example.com,वेबसाइट खुल नहीं रही है।,Hindi,Technical,Medium,Open
+167,Rahul,customer167@example.com,वेबसाइट खुल नहीं रही है।,Hindi,Technical,Medium,Open
+168,Arjun,customer168@example.com,वेबसाइट खुल नहीं रही है।,Hindi,Technical,Medium,Open
+169,Priya,customer169@example.com,मुझे ओटीपी नहीं मिल रहा है।,Hindi,Account,Medium,Open
+170,Arjun,customer170@example.com,मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ।,Hindi,Account,Medium,Open
+171,Priya,customer171@example.com,मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ।,Hindi,Account,Medium,Open
+172,Amit,customer172@example.com,मुझे ओटीपी नहीं मिल रहा है।,Hindi,Account,Medium,Open
+173,Arjun,customer173@example.com,मैं अपना पासवर्ड भूल गया हूँ।,Hindi,Account,Medium,Open
+174,Sneha,customer174@example.com,मुझे ओटीपी नहीं मिल रहा है।,Hindi,Account,Medium,Open
+175,Neha,customer175@example.com,मुझे ओटीपी नहीं मिल रहा है।,Hindi,Account,Medium,Open
+176,Arjun,customer176@example.com,मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ।,Hindi,Account,Medium,Open
+177,Ananya,customer177@example.com,मुझे ओटीपी नहीं मिल रहा है।,Hindi,Account,Medium,Open
+178,Rahul,customer178@example.com,मैं अपना पासवर्ड भूल गया हूँ।,Hindi,Account,Medium,Open
+179,Ravi,customer179@example.com,मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ।,Hindi,Account,Medium,Open
+180,Rahul,customer180@example.com,मैं अपना पासवर्ड भूल गया हूँ।,Hindi,Account,Medium,Open
+181,Neha,customer181@example.com,मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ।,Hindi,Account,Medium,Open
+182,Arjun,customer182@example.com,मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ।,Hindi,Account,Medium,Open
+183,Ananya,customer183@example.com,मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ।,Hindi,Account,Medium,Open
+184,Ravi,customer184@example.com,मुझे ओटीपी नहीं मिल रहा है।,Hindi,Account,Medium,Open
+185,Rahul,customer185@example.com,मुझे ओटीपी नहीं मिल रहा है।,Hindi,Account,Medium,Open
+186,Priya,customer186@example.com,मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ।,Hindi,Account,Medium,Open
+187,Amit,customer187@example.com,मुझे ओटीपी नहीं मिल रहा है।,Hindi,Account,Medium,Open
+188,Rahul,customer188@example.com,मुझे ओटीपी नहीं मिल रहा है।,Hindi,Account,Medium,Open
+189,Amit,customer189@example.com,मैं अपना पासवर्ड भूल गया हूँ।,Hindi,Account,Medium,Open
+190,Amit,customer190@example.com,मैं अपना पासवर्ड भूल गया हूँ।,Hindi,Account,Medium,Open
+191,Arjun,customer191@example.com,मैं अपने अकाउंट में लॉगिन नहीं कर पा रहा हूँ।,Hindi,Account,Medium,Open
+192,Rahul,customer192@example.com,मैं अपना पासवर्ड भूल गया हूँ।,Hindi,Account,Medium,Open
+193,Sneha,customer193@example.com,मुझे संदिग्ध लॉगिन दिखाई दिया।,Hindi,Security,High,Open
+194,Sneha,customer194@example.com,मेरा अकाउंट हैक हो सकता है।,Hindi,Security,High,Open
+195,Priya,customer195@example.com,मेरा अकाउंट हैक हो सकता है।,Hindi,Security,High,Open
+196,Ravi,customer196@example.com,मुझे संदिग्ध लॉगिन दिखाई दिया।,Hindi,Security,High,Open
+197,Amit,customer197@example.com,मेरा अकाउंट हैक हो सकता है।,Hindi,Security,High,Open
+198,Amit,customer198@example.com,किसी ने बिना अनुमति मेरे अकाउंट में प्रवेश किया।,Hindi,Security,High,Open
+199,Ravi,customer199@example.com,किसी ने बिना अनुमति मेरे अकाउंट में प्रवेश किया।,Hindi,Security,High,Open
+200,Amit,customer200@example.com,किसी ने बिना अनुमति मेरे अकाउंट में प्रवेश किया।,Hindi,Security,High,Open
+201,Neha,customer201@example.com,मेरा अकाउंट हैक हो सकता है।,Hindi,Security,High,Open
+202,Sneha,customer202@example.com,मुझे संदिग्ध लॉगिन दिखाई दिया।,Hindi,Security,High,Open
+203,Amit,customer203@example.com,मुझे संदिग्ध लॉगिन दिखाई दिया।,Hindi,Security,High,Open
+204,Priya,customer204@example.com,मेरा अकाउंट हैक हो सकता है।,Hindi,Security,High,Open
+205,Rahul,customer205@example.com,मुझे संदिग्ध लॉगिन दिखाई दिया।,Hindi,Security,High,Open
+206,Sneha,customer206@example.com,मुझे संदिग्ध लॉगिन दिखाई दिया।,Hindi,Security,High,Open
+207,Ananya,customer207@example.com,किसी ने बिना अनुमति मेरे अकाउंट में प्रवेश किया।,Hindi,Security,High,Open
+208,Arjun,customer208@example.com,मुझे संदिग्ध लॉगिन दिखाई दिया।,Hindi,Security,High,Open
+209,Sneha,customer209@example.com,किसी ने बिना अनुमति मेरे अकाउंट में प्रवेश किया।,Hindi,Security,High,Open
+210,Sneha,customer210@example.com,किसी ने बिना अनुमति मेरे अकाउंट में प्रवेश किया।,Hindi,Security,High,Open
+211,Neha,customer211@example.com,मुझे संदिग्ध लॉगिन दिखाई दिया।,Hindi,Security,High,Open
+212,Priya,customer212@example.com,मुझे संदिग्ध लॉगिन दिखाई दिया।,Hindi,Security,High,Open
+213,Neha,customer213@example.com,मुझे संदिग्ध लॉगिन दिखाई दिया।,Hindi,Security,High,Open
+214,Ravi,customer214@example.com,मेरा अकाउंट हैक हो सकता है।,Hindi,Security,High,Open
+215,Neha,customer215@example.com,मेरा अकाउंट हैक हो सकता है।,Hindi,Security,High,Open
+216,Priya,customer216@example.com,किसी ने बिना अनुमति मेरे अकाउंट में प्रवेश किया।,Hindi,Security,High,Open
+217,Amit,customer217@example.com,कृपया मेरी शिकायत का अपडेट दें।,Hindi,Other,Low,Open
+218,Arjun,customer218@example.com,मेरा एक सामान्य सवाल है।,Hindi,Other,Low,Open
+219,Priya,customer219@example.com,मुझे अपनी सेवा के बारे में मदद चाहिए।,Hindi,Other,Low,Open
+220,Ravi,customer220@example.com,मेरा एक सामान्य सवाल है।,Hindi,Other,Low,Open
+221,Neha,customer221@example.com,कृपया मेरी शिकायत का अपडेट दें।,Hindi,Other,Low,Open
+222,Priya,customer222@example.com,कृपया मेरी शिकायत का अपडेट दें।,Hindi,Other,Low,Open
+223,Sneha,customer223@example.com,कृपया मेरी शिकायत का अपडेट दें।,Hindi,Other,Low,Open
+224,Rahul,customer224@example.com,कृपया मेरी शिकायत का अपडेट दें।,Hindi,Other,Low,Open
+225,Ravi,customer225@example.com,मेरा एक सामान्य सवाल है।,Hindi,Other,Low,Open
+226,Sneha,customer226@example.com,मुझे अपनी सेवा के बारे में मदद चाहिए।,Hindi,Other,Low,Open
+227,Ravi,customer227@example.com,कृपया मेरी शिकायत का अपडेट दें।,Hindi,Other,Low,Open
+228,Neha,customer228@example.com,मुझे अपनी सेवा के बारे में मदद चाहिए।,Hindi,Other,Low,Open
+229,Neha,customer229@example.com,मेरा एक सामान्य सवाल है।,Hindi,Other,Low,Open
+230,Priya,customer230@example.com,मेरा एक सामान्य सवाल है।,Hindi,Other,Low,Open
+231,Arjun,customer231@example.com,मेरा एक सामान्य सवाल है।,Hindi,Other,Low,Open
+232,Arjun,customer232@example.com,मेरा एक सामान्य सवाल है।,Hindi,Other,Low,Open
+233,Ravi,customer233@example.com,मेरा एक सामान्य सवाल है।,Hindi,Other,Low,Open
+234,Ravi,customer234@example.com,कृपया मेरी शिकायत का अपडेट दें।,Hindi,Other,Low,Open
+235,Arjun,customer235@example.com,मेरा एक सामान्य सवाल है।,Hindi,Other,Low,Open
+236,Amit,customer236@example.com,मेरा एक सामान्य सवाल है।,Hindi,Other,Low,Open
+237,Ravi,customer237@example.com,मुझे अपनी सेवा के बारे में मदद चाहिए।,Hindi,Other,Low,Open
+238,Ravi,customer238@example.com,मेरा एक सामान्य सवाल है।,Hindi,Other,Low,Open
+239,Amit,customer239@example.com,मेरा एक सामान्य सवाल है।,Hindi,Other,Low,Open
+240,Arjun,customer240@example.com,मेरा एक सामान्य सवाल है।,Hindi,Other,Low,Open
+241,Rahul,customer241@example.com,Mere account se double paise cut gaye.,Hinglish,Billing,Medium,Open
+242,Arjun,customer242@example.com,Mere account se double paise cut gaye.,Hinglish,Billing,Medium,Open
+243,Ravi,customer243@example.com,"Mera payment fail ho gaya hai, help karo.",Hinglish,Billing,Medium,Open
+244,Neha,customer244@example.com,Mera refund abhi tak nahi aaya.,Hinglish,Billing,Medium,Open
+245,Ananya,customer245@example.com,Mere account se double paise cut gaye.,Hinglish,Billing,Medium,Open
+246,Sneha,customer246@example.com,Mere account se double paise cut gaye.,Hinglish,Billing,Medium,Open
+247,Ananya,customer247@example.com,Mera refund abhi tak nahi aaya.,Hinglish,Billing,Medium,Open
+248,Amit,customer248@example.com,Mera refund abhi tak nahi aaya.,Hinglish,Billing,Medium,Open
+249,Priya,customer249@example.com,Mera refund abhi tak nahi aaya.,Hinglish,Billing,Medium,Open
+250,Neha,customer250@example.com,Mere account se double paise cut gaye.,Hinglish,Billing,Medium,Open
+251,Sneha,customer251@example.com,"Mera payment fail ho gaya hai, help karo.",Hinglish,Billing,Medium,Open
+252,Arjun,customer252@example.com,Mera refund abhi tak nahi aaya.,Hinglish,Billing,Medium,Open
+253,Sneha,customer253@example.com,"Mera payment fail ho gaya hai, help karo.",Hinglish,Billing,Medium,Open
+254,Rahul,customer254@example.com,"Mera payment fail ho gaya hai, help karo.",Hinglish,Billing,Medium,Open
+255,Sneha,customer255@example.com,"Mera payment fail ho gaya hai, help karo.",Hinglish,Billing,Medium,Open
+256,Priya,customer256@example.com,Mere account se double paise cut gaye.,Hinglish,Billing,Medium,Open
+257,Ravi,customer257@example.com,Mere account se double paise cut gaye.,Hinglish,Billing,Medium,Open
+258,Sneha,customer258@example.com,Mera refund abhi tak nahi aaya.,Hinglish,Billing,Medium,Open
+259,Ravi,customer259@example.com,Mera refund abhi tak nahi aaya.,Hinglish,Billing,Medium,Open
+260,Ravi,customer260@example.com,Mere account se double paise cut gaye.,Hinglish,Billing,Medium,Open
+261,Amit,customer261@example.com,"Mera payment fail ho gaya hai, help karo.",Hinglish,Billing,Medium,Open
+262,Rahul,customer262@example.com,Mera refund abhi tak nahi aaya.,Hinglish,Billing,Medium,Open
+263,Ravi,customer263@example.com,"Mera payment fail ho gaya hai, help karo.",Hinglish,Billing,Medium,Open
+264,Amit,customer264@example.com,"Mera payment fail ho gaya hai, help karo.",Hinglish,Billing,Medium,Open
+265,Ananya,customer265@example.com,Website open nahi ho rahi hai.,Hinglish,Technical,Medium,Open
+266,Sneha,customer266@example.com,App baar baar crash ho raha hai.,Hinglish,Technical,Medium,Open
+267,Ananya,customer267@example.com,App baar baar crash ho raha hai.,Hinglish,Technical,Medium,Open
+268,Ananya,customer268@example.com,App baar baar crash ho raha hai.,Hinglish,Technical,Medium,Open
+269,Neha,customer269@example.com,Website open nahi ho rahi hai.,Hinglish,Technical,Medium,Open
+270,Ravi,customer270@example.com,Main document upload nahi kar pa raha.,Hinglish,Technical,Medium,Open
+271,Ananya,customer271@example.com,Website open nahi ho rahi hai.,Hinglish,Technical,Medium,Open
+272,Ananya,customer272@example.com,App baar baar crash ho raha hai.,Hinglish,Technical,Medium,Open
+273,Arjun,customer273@example.com,Main document upload nahi kar pa raha.,Hinglish,Technical,Medium,Open
+274,Arjun,customer274@example.com,App baar baar crash ho raha hai.,Hinglish,Technical,Medium,Open
+275,Ananya,customer275@example.com,Website open nahi ho rahi hai.,Hinglish,Technical,Medium,Open
+276,Sneha,customer276@example.com,Website open nahi ho rahi hai.,Hinglish,Technical,Medium,Open
+277,Ananya,customer277@example.com,Main document upload nahi kar pa raha.,Hinglish,Technical,Medium,Open
+278,Arjun,customer278@example.com,App baar baar crash ho raha hai.,Hinglish,Technical,Medium,Open
+279,Arjun,customer279@example.com,App baar baar crash ho raha hai.,Hinglish,Technical,Medium,Open
+280,Neha,customer280@example.com,Main document upload nahi kar pa raha.,Hinglish,Technical,Medium,Open
+281,Priya,customer281@example.com,Website open nahi ho rahi hai.,Hinglish,Technical,Medium,Open
+282,Amit,customer282@example.com,App baar baar crash ho raha hai.,Hinglish,Technical,Medium,Open
+283,Ravi,customer283@example.com,App baar baar crash ho raha hai.,Hinglish,Technical,Medium,Open
+284,Amit,customer284@example.com,Website open nahi ho rahi hai.,Hinglish,Technical,Medium,Open
+285,Sneha,customer285@example.com,Website open nahi ho rahi hai.,Hinglish,Technical,Medium,Open
+286,Ravi,customer286@example.com,App baar baar crash ho raha hai.,Hinglish,Technical,Medium,Open
+287,Neha,customer287@example.com,Main document upload nahi kar pa raha.,Hinglish,Technical,Medium,Open
+288,Ananya,customer288@example.com,Website open nahi ho rahi hai.,Hinglish,Technical,Medium,Open
+289,Rahul,customer289@example.com,Main password bhool gaya hoon.,Hinglish,Account,Medium,Open
+290,Ravi,customer290@example.com,Main apne account mein login nahi kar pa raha.,Hinglish,Account,Medium,Open
+291,Rahul,customer291@example.com,Main password bhool gaya hoon.,Hinglish,Account,Medium,Open
+292,Ravi,customer292@example.com,Mujhe OTP nahi mil raha.,Hinglish,Account,Medium,Open
+293,Rahul,customer293@example.com,Main password bhool gaya hoon.,Hinglish,Account,Medium,Open
+294,Arjun,customer294@example.com,Main password bhool gaya hoon.,Hinglish,Account,Medium,Open
+295,Ravi,customer295@example.com,Main password bhool gaya hoon.,Hinglish,Account,Medium,Open
+296,Sneha,customer296@example.com,Mujhe OTP nahi mil raha.,Hinglish,Account,Medium,Open
+297,Sneha,customer297@example.com,Main password bhool gaya hoon.,Hinglish,Account,Medium,Open
+298,Ravi,customer298@example.com,Main password bhool gaya hoon.,Hinglish,Account,Medium,Open
+299,Rahul,customer299@example.com,Main password bhool gaya hoon.,Hinglish,Account,Medium,Open
+300,Neha,customer300@example.com,Main password bhool gaya hoon.,Hinglish,Account,Medium,Open
+301,Ravi,customer301@example.com,Mujhe OTP nahi mil raha.,Hinglish,Account,Medium,Open
+302,Amit,customer302@example.com,Mujhe OTP nahi mil raha.,Hinglish,Account,Medium,Open
+303,Amit,customer303@example.com,Main password bhool gaya hoon.,Hinglish,Account,Medium,Open
+304,Rahul,customer304@example.com,Mujhe OTP nahi mil raha.,Hinglish,Account,Medium,Open
+305,Rahul,customer305@example.com,Main password bhool gaya hoon.,Hinglish,Account,Medium,Open
+306,Ravi,customer306@example.com,Main apne account mein login nahi kar pa raha.,Hinglish,Account,Medium,Open
+307,Ananya,customer307@example.com,Main apne account mein login nahi kar pa raha.,Hinglish,Account,Medium,Open
+308,Rahul,customer308@example.com,Main apne account mein login nahi kar pa raha.,Hinglish,Account,Medium,Open
+309,Ravi,customer309@example.com,Main password bhool gaya hoon.,Hinglish,Account,Medium,Open
+310,Sneha,customer310@example.com,Main password bhool gaya hoon.,Hinglish,Account,Medium,Open
+311,Neha,customer311@example.com,Main password bhool gaya hoon.,Hinglish,Account,Medium,Open
+312,Ravi,customer312@example.com,Main password bhool gaya hoon.,Hinglish,Account,Medium,Open
+313,Ravi,customer313@example.com,Mujhe suspicious login dikha hai.,Hinglish,Security,High,Open
+314,Priya,customer314@example.com,Mujhe suspicious login dikha hai.,Hinglish,Security,High,Open
+315,Rahul,customer315@example.com,Mujhe suspicious login dikha hai.,Hinglish,Security,High,Open
+316,Rahul,customer316@example.com,Mera account hack ho gaya shayad.,Hinglish,Security,High,Open
+317,Sneha,customer317@example.com,Mujhe suspicious login dikha hai.,Hinglish,Security,High,Open
+318,Priya,customer318@example.com,Mera account hack ho gaya shayad.,Hinglish,Security,High,Open
+319,Rahul,customer319@example.com,Mera account hack ho gaya shayad.,Hinglish,Security,High,Open
+320,Sneha,customer320@example.com,Kisi ne mera account access kiya hai.,Hinglish,Security,High,Open
+321,Rahul,customer321@example.com,Kisi ne mera account access kiya hai.,Hinglish,Security,High,Open
+322,Amit,customer322@example.com,Mera account hack ho gaya shayad.,Hinglish,Security,High,Open
+323,Amit,customer323@example.com,Kisi ne mera account access kiya hai.,Hinglish,Security,High,Open
+324,Priya,customer324@example.com,Mujhe suspicious login dikha hai.,Hinglish,Security,High,Open
+325,Sneha,customer325@example.com,Mera account hack ho gaya shayad.,Hinglish,Security,High,Open
+326,Arjun,customer326@example.com,Mujhe suspicious login dikha hai.,Hinglish,Security,High,Open
+327,Amit,customer327@example.com,Mujhe suspicious login dikha hai.,Hinglish,Security,High,Open
+328,Priya,customer328@example.com,Mera account hack ho gaya shayad.,Hinglish,Security,High,Open
+329,Arjun,customer329@example.com,Kisi ne mera account access kiya hai.,Hinglish,Security,High,Open
+330,Rahul,customer330@example.com,Kisi ne mera account access kiya hai.,Hinglish,Security,High,Open
+331,Ravi,customer331@example.com,Mujhe suspicious login dikha hai.,Hinglish,Security,High,Open
+332,Sneha,customer332@example.com,Mujhe suspicious login dikha hai.,Hinglish,Security,High,Open
+333,Sneha,customer333@example.com,Kisi ne mera account access kiya hai.,Hinglish,Security,High,Open
+334,Arjun,customer334@example.com,Kisi ne mera account access kiya hai.,Hinglish,Security,High,Open
+335,Priya,customer335@example.com,Mera account hack ho gaya shayad.,Hinglish,Security,High,Open
+336,Rahul,customer336@example.com,Mera account hack ho gaya shayad.,Hinglish,Security,High,Open
+337,Ravi,customer337@example.com,Meri request ka update do.,Hinglish,Other,Low,Open
+338,Neha,customer338@example.com,Mera ek general question hai.,Hinglish,Other,Low,Open
+339,Neha,customer339@example.com,Mujhe service ke baare mein help chahiye.,Hinglish,Other,Low,Open
+340,Ravi,customer340@example.com,Mujhe service ke baare mein help chahiye.,Hinglish,Other,Low,Open
+341,Priya,customer341@example.com,Meri request ka update do.,Hinglish,Other,Low,Open
+342,Neha,customer342@example.com,Meri request ka update do.,Hinglish,Other,Low,Open
+343,Ananya,customer343@example.com,Mera ek general question hai.,Hinglish,Other,Low,Open
+344,Amit,customer344@example.com,Mera ek general question hai.,Hinglish,Other,Low,Open
+345,Amit,customer345@example.com,Meri request ka update do.,Hinglish,Other,Low,Open
+346,Arjun,customer346@example.com,Mera ek general question hai.,Hinglish,Other,Low,Open
+347,Ananya,customer347@example.com,Mera ek general question hai.,Hinglish,Other,Low,Open
+348,Ravi,customer348@example.com,Meri request ka update do.,Hinglish,Other,Low,Open
+349,Arjun,customer349@example.com,Mera ek general question hai.,Hinglish,Other,Low,Open
+350,Sneha,customer350@example.com,Meri request ka update do.,Hinglish,Other,Low,Open
+351,Arjun,customer351@example.com,Mujhe service ke baare mein help chahiye.,Hinglish,Other,Low,Open
+352,Sneha,customer352@example.com,Meri request ka update do.,Hinglish,Other,Low,Open
+353,Ravi,customer353@example.com,Meri request ka update do.,Hinglish,Other,Low,Open
+354,Rahul,customer354@example.com,Meri request ka update do.,Hinglish,Other,Low,Open
+355,Neha,customer355@example.com,Meri request ka update do.,Hinglish,Other,Low,Open
+356,Ananya,customer356@example.com,Mujhe service ke baare mein help chahiye.,Hinglish,Other,Low,Open
+357,Neha,customer357@example.com,Mujhe service ke baare mein help chahiye.,Hinglish,Other,Low,Open
+358,Neha,customer358@example.com,Meri request ka update do.,Hinglish,Other,Low,Open
+359,Arjun,customer359@example.com,Meri request ka update do.,Hinglish,Other,Low,Open
+360,Rahul,customer360@example.com,Mera ek general question hai.,Hinglish,Other,Low,Open
+361,Sneha,customer361@example.com,আমি এখনও রিফান্ড পাইনি।,Bangla,Billing,Medium,Open
+362,Sneha,customer362@example.com,আমার পেমেন্ট ব্যর্থ হয়েছে। সাহায্য করুন।,Bangla,Billing,Medium,Open
+363,Ravi,customer363@example.com,আমি এখনও রিফান্ড পাইনি।,Bangla,Billing,Medium,Open
+364,Sneha,customer364@example.com,আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে।,Bangla,Billing,Medium,Open
+365,Ananya,customer365@example.com,আমি এখনও রিফান্ড পাইনি।,Bangla,Billing,Medium,Open
+366,Ananya,customer366@example.com,আমি এখনও রিফান্ড পাইনি।,Bangla,Billing,Medium,Open
+367,Rahul,customer367@example.com,আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে।,Bangla,Billing,Medium,Open
+368,Arjun,customer368@example.com,আমার পেমেন্ট ব্যর্থ হয়েছে। সাহায্য করুন।,Bangla,Billing,Medium,Open
+369,Ravi,customer369@example.com,আমার পেমেন্ট ব্যর্থ হয়েছে। সাহায্য করুন।,Bangla,Billing,Medium,Open
+370,Sneha,customer370@example.com,আমি এখনও রিফান্ড পাইনি।,Bangla,Billing,Medium,Open
+371,Neha,customer371@example.com,আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে।,Bangla,Billing,Medium,Open
+372,Neha,customer372@example.com,আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে।,Bangla,Billing,Medium,Open
+373,Neha,customer373@example.com,আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে।,Bangla,Billing,Medium,Open
+374,Ananya,customer374@example.com,আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে।,Bangla,Billing,Medium,Open
+375,Arjun,customer375@example.com,আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে।,Bangla,Billing,Medium,Open
+376,Sneha,customer376@example.com,আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে।,Bangla,Billing,Medium,Open
+377,Sneha,customer377@example.com,আমার পেমেন্ট ব্যর্থ হয়েছে। সাহায্য করুন।,Bangla,Billing,Medium,Open
+378,Priya,customer378@example.com,আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে।,Bangla,Billing,Medium,Open
+379,Amit,customer379@example.com,আমি এখনও রিফান্ড পাইনি।,Bangla,Billing,Medium,Open
+380,Sneha,customer380@example.com,আমার পেমেন্ট ব্যর্থ হয়েছে। সাহায্য করুন।,Bangla,Billing,Medium,Open
+381,Ananya,customer381@example.com,আমি এখনও রিফান্ড পাইনি।,Bangla,Billing,Medium,Open
+382,Arjun,customer382@example.com,আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে।,Bangla,Billing,Medium,Open
+383,Sneha,customer383@example.com,আমার পেমেন্ট ব্যর্থ হয়েছে। সাহায্য করুন।,Bangla,Billing,Medium,Open
+384,Sneha,customer384@example.com,আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে।,Bangla,Billing,Medium,Open
+385,Amit,customer385@example.com,আমি ডকুমেন্ট আপলোড করতে পারছি না।,Bangla,Technical,Medium,Open
+386,Rahul,customer386@example.com,আমি ডকুমেন্ট আপলোড করতে পারছি না।,Bangla,Technical,Medium,Open
+387,Amit,customer387@example.com,ওয়েবসাইট খুলছে না।,Bangla,Technical,Medium,Open
+388,Rahul,customer388@example.com,আমি ডকুমেন্ট আপলোড করতে পারছি না।,Bangla,Technical,Medium,Open
+389,Arjun,customer389@example.com,অ্যাপটি বারবার বন্ধ হয়ে যাচ্ছে।,Bangla,Technical,Medium,Open
+390,Amit,customer390@example.com,ওয়েবসাইট খুলছে না।,Bangla,Technical,Medium,Open
+391,Ananya,customer391@example.com,ওয়েবসাইট খুলছে না।,Bangla,Technical,Medium,Open
+392,Rahul,customer392@example.com,অ্যাপটি বারবার বন্ধ হয়ে যাচ্ছে।,Bangla,Technical,Medium,Open
+393,Arjun,customer393@example.com,ওয়েবসাইট খুলছে না।,Bangla,Technical,Medium,Open
+394,Ananya,customer394@example.com,আমি ডকুমেন্ট আপলোড করতে পারছি না।,Bangla,Technical,Medium,Open
+395,Neha,customer395@example.com,আমি ডকুমেন্ট আপলোড করতে পারছি না।,Bangla,Technical,Medium,Open
+396,Rahul,customer396@example.com,অ্যাপটি বারবার বন্ধ হয়ে যাচ্ছে।,Bangla,Technical,Medium,Open
+397,Ananya,customer397@example.com,আমি ডকুমেন্ট আপলোড করতে পারছি না।,Bangla,Technical,Medium,Open
+398,Priya,customer398@example.com,অ্যাপটি বারবার বন্ধ হয়ে যাচ্ছে।,Bangla,Technical,Medium,Open
+399,Ananya,customer399@example.com,আমি ডকুমেন্ট আপলোড করতে পারছি না।,Bangla,Technical,Medium,Open
+400,Rahul,customer400@example.com,অ্যাপটি বারবার বন্ধ হয়ে যাচ্ছে।,Bangla,Technical,Medium,Open
+401,Amit,customer401@example.com,অ্যাপটি বারবার বন্ধ হয়ে যাচ্ছে।,Bangla,Technical,Medium,Open
+402,Arjun,customer402@example.com,ওয়েবসাইট খুলছে না।,Bangla,Technical,Medium,Open
+403,Sneha,customer403@example.com,অ্যাপটি বারবার বন্ধ হয়ে যাচ্ছে।,Bangla,Technical,Medium,Open
+404,Ravi,customer404@example.com,অ্যাপটি বারবার বন্ধ হয়ে যাচ্ছে।,Bangla,Technical,Medium,Open
+405,Sneha,customer405@example.com,ওয়েবসাইট খুলছে না।,Bangla,Technical,Medium,Open
+406,Ravi,customer406@example.com,ওয়েবসাইট খুলছে না।,Bangla,Technical,Medium,Open
+407,Ananya,customer407@example.com,আমি ডকুমেন্ট আপলোড করতে পারছি না।,Bangla,Technical,Medium,Open
+408,Ravi,customer408@example.com,আমি ডকুমেন্ট আপলোড করতে পারছি না।,Bangla,Technical,Medium,Open
+409,Rahul,customer409@example.com,আমি আমার পাসওয়ার্ড ভুলে গেছি।,Bangla,Account,Medium,Open
+410,Priya,customer410@example.com,আমি ওটিপি পাচ্ছি না।,Bangla,Account,Medium,Open
+411,Sneha,customer411@example.com,আমি আমার অ্যাকাউন্টে লগইন করতে পারছি না।,Bangla,Account,Medium,Open
+412,Priya,customer412@example.com,আমি আমার পাসওয়ার্ড ভুলে গেছি।,Bangla,Account,Medium,Open
+413,Sneha,customer413@example.com,আমি আমার অ্যাকাউন্টে লগইন করতে পারছি না।,Bangla,Account,Medium,Open
+414,Priya,customer414@example.com,আমি আমার অ্যাকাউন্টে লগইন করতে পারছি না।,Bangla,Account,Medium,Open
+415,Rahul,customer415@example.com,আমি আমার অ্যাকাউন্টে লগইন করতে পারছি না।,Bangla,Account,Medium,Open
+416,Ananya,customer416@example.com,আমি আমার পাসওয়ার্ড ভুলে গেছি।,Bangla,Account,Medium,Open
+417,Ananya,customer417@example.com,আমি ওটিপি পাচ্ছি না।,Bangla,Account,Medium,Open
+418,Rahul,customer418@example.com,আমি আমার পাসওয়ার্ড ভুলে গেছি।,Bangla,Account,Medium,Open
+419,Arjun,customer419@example.com,আমি আমার অ্যাকাউন্টে লগইন করতে পারছি না।,Bangla,Account,Medium,Open
+420,Arjun,customer420@example.com,আমি ওটিপি পাচ্ছি না।,Bangla,Account,Medium,Open
+421,Ananya,customer421@example.com,আমি ওটিপি পাচ্ছি না।,Bangla,Account,Medium,Open
+422,Sneha,customer422@example.com,আমি আমার অ্যাকাউন্টে লগইন করতে পারছি না।,Bangla,Account,Medium,Open
+423,Sneha,customer423@example.com,আমি আমার পাসওয়ার্ড ভুলে গেছি।,Bangla,Account,Medium,Open
+424,Priya,customer424@example.com,আমি আমার পাসওয়ার্ড ভুলে গেছি।,Bangla,Account,Medium,Open
+425,Sneha,customer425@example.com,আমি ওটিপি পাচ্ছি না।,Bangla,Account,Medium,Open
+426,Amit,customer426@example.com,আমি ওটিপি পাচ্ছি না।,Bangla,Account,Medium,Open
+427,Amit,customer427@example.com,আমি আমার পাসওয়ার্ড ভুলে গেছি।,Bangla,Account,Medium,Open
+428,Rahul,customer428@example.com,আমি আমার অ্যাকাউন্টে লগইন করতে পারছি না।,Bangla,Account,Medium,Open
+429,Arjun,customer429@example.com,আমি আমার অ্যাকাউন্টে লগইন করতে পারছি না।,Bangla,Account,Medium,Open
+430,Arjun,customer430@example.com,আমি ওটিপি পাচ্ছি না।,Bangla,Account,Medium,Open
+431,Priya,customer431@example.com,আমি আমার পাসওয়ার্ড ভুলে গেছি।,Bangla,Account,Medium,Open
+432,Arjun,customer432@example.com,আমি আমার পাসওয়ার্ড ভুলে গেছি।,Bangla,Account,Medium,Open
+433,Ravi,customer433@example.com,আমার অ্যাকাউন্ট হ্যাক হয়েছে বলে মনে হচ্ছে।,Bangla,Security,High,Open
+434,Ananya,customer434@example.com,আমি একটি সন্দেহজনক লগইন দেখেছি।,Bangla,Security,High,Open
+435,Priya,customer435@example.com,আমি একটি সন্দেহজনক লগইন দেখেছি।,Bangla,Security,High,Open
+436,Rahul,customer436@example.com,আমার অ্যাকাউন্ট হ্যাক হয়েছে বলে মনে হচ্ছে।,Bangla,Security,High,Open
+437,Neha,customer437@example.com,আমি একটি সন্দেহজনক লগইন দেখেছি।,Bangla,Security,High,Open
+438,Arjun,customer438@example.com,আমার অ্যাকাউন্ট হ্যাক হয়েছে বলে মনে হচ্ছে।,Bangla,Security,High,Open
+439,Priya,customer439@example.com,কেউ অনুমতি ছাড়া আমার অ্যাকাউন্টে প্রবেশ করেছে।,Bangla,Security,High,Open
+440,Rahul,customer440@example.com,কেউ অনুমতি ছাড়া আমার অ্যাকাউন্টে প্রবেশ করেছে।,Bangla,Security,High,Open
+441,Arjun,customer441@example.com,আমার অ্যাকাউন্ট হ্যাক হয়েছে বলে মনে হচ্ছে।,Bangla,Security,High,Open
+442,Rahul,customer442@example.com,আমার অ্যাকাউন্ট হ্যাক হয়েছে বলে মনে হচ্ছে।,Bangla,Security,High,Open
+443,Ananya,customer443@example.com,কেউ অনুমতি ছাড়া আমার অ্যাকাউন্টে প্রবেশ করেছে।,Bangla,Security,High,Open
+444,Ananya,customer444@example.com,আমার অ্যাকাউন্ট হ্যাক হয়েছে বলে মনে হচ্ছে।,Bangla,Security,High,Open
+445,Amit,customer445@example.com,আমি একটি সন্দেহজনক লগইন দেখেছি।,Bangla,Security,High,Open
+446,Ravi,customer446@example.com,আমার অ্যাকাউন্ট হ্যাক হয়েছে বলে মনে হচ্ছে।,Bangla,Security,High,Open
+447,Ananya,customer447@example.com,আমার অ্যাকাউন্ট হ্যাক হয়েছে বলে মনে হচ্ছে।,Bangla,Security,High,Open
+448,Ananya,customer448@example.com,কেউ অনুমতি ছাড়া আমার অ্যাকাউন্টে প্রবেশ করেছে।,Bangla,Security,High,Open
+449,Ravi,customer449@example.com,আমি একটি সন্দেহজনক লগইন দেখেছি।,Bangla,Security,High,Open
+450,Neha,customer450@example.com,আমি একটি সন্দেহজনক লগইন দেখেছি।,Bangla,Security,High,Open
+451,Priya,customer451@example.com,আমার অ্যাকাউন্ট হ্যাক হয়েছে বলে মনে হচ্ছে।,Bangla,Security,High,Open
+452,Neha,customer452@example.com,কেউ অনুমতি ছাড়া আমার অ্যাকাউন্টে প্রবেশ করেছে।,Bangla,Security,High,Open
+453,Ananya,customer453@example.com,আমি একটি সন্দেহজনক লগইন দেখেছি।,Bangla,Security,High,Open
+454,Ravi,customer454@example.com,আমি একটি সন্দেহজনক লগইন দেখেছি।,Bangla,Security,High,Open
+455,Rahul,customer455@example.com,আমার অ্যাকাউন্ট হ্যাক হয়েছে বলে মনে হচ্ছে।,Bangla,Security,High,Open
+456,Priya,customer456@example.com,আমি একটি সন্দেহজনক লগইন দেখেছি।,Bangla,Security,High,Open
+457,Arjun,customer457@example.com,আমার অনুরোধের আপডেট দিন।,Bangla,Other,Low,Open
+458,Priya,customer458@example.com,আমার অনুরোধের আপডেট দিন।,Bangla,Other,Low,Open
+459,Rahul,customer459@example.com,আমার অনুরোধের আপডেট দিন।,Bangla,Other,Low,Open
+460,Ananya,customer460@example.com,আমার একটি সাধারণ প্রশ্ন আছে।,Bangla,Other,Low,Open
+461,Rahul,customer461@example.com,আমার অনুরোধের আপডেট দিন।,Bangla,Other,Low,Open
+462,Neha,customer462@example.com,আমার পরিষেবা সম্পর্কে সাহায্য দরকার।,Bangla,Other,Low,Open
+463,Ananya,customer463@example.com,আমার একটি সাধারণ প্রশ্ন আছে।,Bangla,Other,Low,Open
+464,Ananya,customer464@example.com,আমার একটি সাধারণ প্রশ্ন আছে।,Bangla,Other,Low,Open
+465,Sneha,customer465@example.com,আমার পরিষেবা সম্পর্কে সাহায্য দরকার।,Bangla,Other,Low,Open
+466,Amit,customer466@example.com,আমার অনুরোধের আপডেট দিন।,Bangla,Other,Low,Open
+467,Ananya,customer467@example.com,আমার অনুরোধের আপডেট দিন।,Bangla,Other,Low,Open
+468,Ananya,customer468@example.com,আমার একটি সাধারণ প্রশ্ন আছে।,Bangla,Other,Low,Open
+469,Rahul,customer469@example.com,আমার পরিষেবা সম্পর্কে সাহায্য দরকার।,Bangla,Other,Low,Open
+470,Sneha,customer470@example.com,আমার একটি সাধারণ প্রশ্ন আছে।,Bangla,Other,Low,Open
+471,Amit,customer471@example.com,আমার একটি সাধারণ প্রশ্ন আছে।,Bangla,Other,Low,Open
+472,Rahul,customer472@example.com,আমার অনুরোধের আপডেট দিন।,Bangla,Other,Low,Open
+473,Ravi,customer473@example.com,আমার একটি সাধারণ প্রশ্ন আছে।,Bangla,Other,Low,Open
+474,Sneha,customer474@example.com,আমার পরিষেবা সম্পর্কে সাহায্য দরকার।,Bangla,Other,Low,Open
+475,Ananya,customer475@example.com,আমার পরিষেবা সম্পর্কে সাহায্য দরকার।,Bangla,Other,Low,Open
+476,Amit,customer476@example.com,আমার পরিষেবা সম্পর্কে সাহায্য দরকার।,Bangla,Other,Low,Open
+477,Arjun,customer477@example.com,আমার অনুরোধের আপডেট দিন।,Bangla,Other,Low,Open
+478,Arjun,customer478@example.com,আমার একটি সাধারণ প্রশ্ন আছে।,Bangla,Other,Low,Open
+479,Ananya,customer479@example.com,আমার অনুরোধের আপডেট দিন।,Bangla,Other,Low,Open
+480,Sneha,customer480@example.com,আমার অনুরোধের আপডেট দিন।,Bangla,Other,Low,Open
+481,Amit,customer481@example.com,Amar account theke duibar taka keteche.,Banglish,Billing,Medium,Open
+482,Sneha,customer482@example.com,Amar account theke duibar taka keteche.,Banglish,Billing,Medium,Open
+483,Amit,customer483@example.com,Ami ekhono refund paini.,Banglish,Billing,Medium,Open
+484,Arjun,customer484@example.com,"Amar payment fail hoyeche, help korun.",Banglish,Billing,Medium,Open
+485,Neha,customer485@example.com,Amar account theke duibar taka keteche.,Banglish,Billing,Medium,Open
+486,Arjun,customer486@example.com,Ami ekhono refund paini.,Banglish,Billing,Medium,Open
+487,Arjun,customer487@example.com,"Amar payment fail hoyeche, help korun.",Banglish,Billing,Medium,Open
+488,Arjun,customer488@example.com,Ami ekhono refund paini.,Banglish,Billing,Medium,Open
+489,Ananya,customer489@example.com,Ami ekhono refund paini.,Banglish,Billing,Medium,Open
+490,Ananya,customer490@example.com,"Amar payment fail hoyeche, help korun.",Banglish,Billing,Medium,Open
+491,Ananya,customer491@example.com,Ami ekhono refund paini.,Banglish,Billing,Medium,Open
+492,Neha,customer492@example.com,Amar account theke duibar taka keteche.,Banglish,Billing,Medium,Open
+493,Ravi,customer493@example.com,Ami ekhono refund paini.,Banglish,Billing,Medium,Open
+494,Neha,customer494@example.com,Amar account theke duibar taka keteche.,Banglish,Billing,Medium,Open
+495,Sneha,customer495@example.com,"Amar payment fail hoyeche, help korun.",Banglish,Billing,Medium,Open
+496,Ravi,customer496@example.com,Ami ekhono refund paini.,Banglish,Billing,Medium,Open
+497,Ravi,customer497@example.com,"Amar payment fail hoyeche, help korun.",Banglish,Billing,Medium,Open
+498,Neha,customer498@example.com,"Amar payment fail hoyeche, help korun.",Banglish,Billing,Medium,Open
+499,Ananya,customer499@example.com,Ami ekhono refund paini.,Banglish,Billing,Medium,Open
+500,Ravi,customer500@example.com,Ami ekhono refund paini.,Banglish,Billing,Medium,Open
+501,Amit,customer501@example.com,Amar account theke duibar taka keteche.,Banglish,Billing,Medium,Open
+502,Rahul,customer502@example.com,Amar account theke duibar taka keteche.,Banglish,Billing,Medium,Open
+503,Neha,customer503@example.com,"Amar payment fail hoyeche, help korun.",Banglish,Billing,Medium,Open
+504,Ananya,customer504@example.com,"Amar payment fail hoyeche, help korun.",Banglish,Billing,Medium,Open
+505,Ananya,customer505@example.com,App bar bar bondho hoye jacche.,Banglish,Technical,Medium,Open
+506,Amit,customer506@example.com,App bar bar bondho hoye jacche.,Banglish,Technical,Medium,Open
+507,Amit,customer507@example.com,Ami document upload korte parchi na.,Banglish,Technical,Medium,Open
+508,Ananya,customer508@example.com,App bar bar bondho hoye jacche.,Banglish,Technical,Medium,Open
+509,Neha,customer509@example.com,Ami document upload korte parchi na.,Banglish,Technical,Medium,Open
+510,Ravi,customer510@example.com,Website open hocche na.,Banglish,Technical,Medium,Open
+511,Priya,customer511@example.com,Website open hocche na.,Banglish,Technical,Medium,Open
+512,Ravi,customer512@example.com,Ami document upload korte parchi na.,Banglish,Technical,Medium,Open
+513,Ananya,customer513@example.com,Ami document upload korte parchi na.,Banglish,Technical,Medium,Open
+514,Rahul,customer514@example.com,Website open hocche na.,Banglish,Technical,Medium,Open
+515,Priya,customer515@example.com,Website open hocche na.,Banglish,Technical,Medium,Open
+516,Arjun,customer516@example.com,App bar bar bondho hoye jacche.,Banglish,Technical,Medium,Open
+517,Priya,customer517@example.com,App bar bar bondho hoye jacche.,Banglish,Technical,Medium,Open
+518,Priya,customer518@example.com,Ami document upload korte parchi na.,Banglish,Technical,Medium,Open
+519,Priya,customer519@example.com,Website open hocche na.,Banglish,Technical,Medium,Open
+520,Amit,customer520@example.com,Ami document upload korte parchi na.,Banglish,Technical,Medium,Open
+521,Arjun,customer521@example.com,Website open hocche na.,Banglish,Technical,Medium,Open
+522,Rahul,customer522@example.com,App bar bar bondho hoye jacche.,Banglish,Technical,Medium,Open
+523,Rahul,customer523@example.com,Ami document upload korte parchi na.,Banglish,Technical,Medium,Open
+524,Neha,customer524@example.com,Ami document upload korte parchi na.,Banglish,Technical,Medium,Open
+525,Ravi,customer525@example.com,Ami document upload korte parchi na.,Banglish,Technical,Medium,Open
+526,Sneha,customer526@example.com,App bar bar bondho hoye jacche.,Banglish,Technical,Medium,Open
+527,Ravi,customer527@example.com,Website open hocche na.,Banglish,Technical,Medium,Open
+528,Amit,customer528@example.com,Website open hocche na.,Banglish,Technical,Medium,Open
+529,Amit,customer529@example.com,Ami amar account e login korte parchi na.,Banglish,Account,Medium,Open
+530,Ravi,customer530@example.com,Ami amar account e login korte parchi na.,Banglish,Account,Medium,Open
+531,Sneha,customer531@example.com,Ami OTP pachhi na.,Banglish,Account,Medium,Open
+532,Amit,customer532@example.com,Ami password bhule gechi.,Banglish,Account,Medium,Open
+533,Ananya,customer533@example.com,Ami amar account e login korte parchi na.,Banglish,Account,Medium,Open
+534,Arjun,customer534@example.com,Ami OTP pachhi na.,Banglish,Account,Medium,Open
+535,Arjun,customer535@example.com,Ami password bhule gechi.,Banglish,Account,Medium,Open
+536,Rahul,customer536@example.com,Ami OTP pachhi na.,Banglish,Account,Medium,Open
+537,Arjun,customer537@example.com,Ami password bhule gechi.,Banglish,Account,Medium,Open
+538,Amit,customer538@example.com,Ami OTP pachhi na.,Banglish,Account,Medium,Open
+539,Ananya,customer539@example.com,Ami amar account e login korte parchi na.,Banglish,Account,Medium,Open
+540,Arjun,customer540@example.com,Ami password bhule gechi.,Banglish,Account,Medium,Open
+541,Ravi,customer541@example.com,Ami OTP pachhi na.,Banglish,Account,Medium,Open
+542,Arjun,customer542@example.com,Ami OTP pachhi na.,Banglish,Account,Medium,Open
+543,Arjun,customer543@example.com,Ami password bhule gechi.,Banglish,Account,Medium,Open
+544,Ravi,customer544@example.com,Ami amar account e login korte parchi na.,Banglish,Account,Medium,Open
+545,Priya,customer545@example.com,Ami password bhule gechi.,Banglish,Account,Medium,Open
+546,Ravi,customer546@example.com,Ami amar account e login korte parchi na.,Banglish,Account,Medium,Open
+547,Neha,customer547@example.com,Ami OTP pachhi na.,Banglish,Account,Medium,Open
+548,Arjun,customer548@example.com,Ami OTP pachhi na.,Banglish,Account,Medium,Open
+549,Arjun,customer549@example.com,Ami OTP pachhi na.,Banglish,Account,Medium,Open
+550,Ravi,customer550@example.com,Ami amar account e login korte parchi na.,Banglish,Account,Medium,Open
+551,Rahul,customer551@example.com,Ami password bhule gechi.,Banglish,Account,Medium,Open
+552,Rahul,customer552@example.com,Ami OTP pachhi na.,Banglish,Account,Medium,Open
+553,Ananya,customer553@example.com,Amar account hack hoyeche mone hocche.,Banglish,Security,High,Open
+554,Sneha,customer554@example.com,Ami suspicious login dekhechi.,Banglish,Security,High,Open
+555,Neha,customer555@example.com,Amar account hack hoyeche mone hocche.,Banglish,Security,High,Open
+556,Sneha,customer556@example.com,Keu amar account e permission chara dhukechhe.,Banglish,Security,High,Open
+557,Arjun,customer557@example.com,Amar account hack hoyeche mone hocche.,Banglish,Security,High,Open
+558,Amit,customer558@example.com,Amar account hack hoyeche mone hocche.,Banglish,Security,High,Open
+559,Priya,customer559@example.com,Amar account hack hoyeche mone hocche.,Banglish,Security,High,Open
+560,Rahul,customer560@example.com,Amar account hack hoyeche mone hocche.,Banglish,Security,High,Open
+561,Ananya,customer561@example.com,Ami suspicious login dekhechi.,Banglish,Security,High,Open
+562,Neha,customer562@example.com,Keu amar account e permission chara dhukechhe.,Banglish,Security,High,Open
+563,Amit,customer563@example.com,Amar account hack hoyeche mone hocche.,Banglish,Security,High,Open
+564,Arjun,customer564@example.com,Keu amar account e permission chara dhukechhe.,Banglish,Security,High,Open
+565,Ravi,customer565@example.com,Ami suspicious login dekhechi.,Banglish,Security,High,Open
+566,Sneha,customer566@example.com,Keu amar account e permission chara dhukechhe.,Banglish,Security,High,Open
+567,Neha,customer567@example.com,Keu amar account e permission chara dhukechhe.,Banglish,Security,High,Open
+568,Arjun,customer568@example.com,Amar account hack hoyeche mone hocche.,Banglish,Security,High,Open
+569,Arjun,customer569@example.com,Keu amar account e permission chara dhukechhe.,Banglish,Security,High,Open
+570,Arjun,customer570@example.com,Ami suspicious login dekhechi.,Banglish,Security,High,Open
+571,Neha,customer571@example.com,Amar account hack hoyeche mone hocche.,Banglish,Security,High,Open
+572,Ananya,customer572@example.com,Keu amar account e permission chara dhukechhe.,Banglish,Security,High,Open
+573,Amit,customer573@example.com,Keu amar account e permission chara dhukechhe.,Banglish,Security,High,Open
+574,Ravi,customer574@example.com,Keu amar account e permission chara dhukechhe.,Banglish,Security,High,Open
+575,Neha,customer575@example.com,Amar account hack hoyeche mone hocche.,Banglish,Security,High,Open
+576,Ravi,customer576@example.com,Keu amar account e permission chara dhukechhe.,Banglish,Security,High,Open
+577,Arjun,customer577@example.com,Amar service niye help dorkar.,Banglish,Other,Low,Open
+578,Priya,customer578@example.com,Amar ekta general question ache.,Banglish,Other,Low,Open
+579,Neha,customer579@example.com,Amar request er update din.,Banglish,Other,Low,Open
+580,Arjun,customer580@example.com,Amar ekta general question ache.,Banglish,Other,Low,Open
+581,Ravi,customer581@example.com,Amar ekta general question ache.,Banglish,Other,Low,Open
+582,Neha,customer582@example.com,Amar ekta general question ache.,Banglish,Other,Low,Open
+583,Sneha,customer583@example.com,Amar service niye help dorkar.,Banglish,Other,Low,Open
+584,Rahul,customer584@example.com,Amar request er update din.,Banglish,Other,Low,Open
+585,Neha,customer585@example.com,Amar ekta general question ache.,Banglish,Other,Low,Open
+586,Sneha,customer586@example.com,Amar ekta general question ache.,Banglish,Other,Low,Open
+587,Priya,customer587@example.com,Amar ekta general question ache.,Banglish,Other,Low,Open
+588,Ananya,customer588@example.com,Amar ekta general question ache.,Banglish,Other,Low,Open
+589,Arjun,customer589@example.com,Amar ekta general question ache.,Banglish,Other,Low,Open
+590,Ravi,customer590@example.com,Amar ekta general question ache.,Banglish,Other,Low,Open
+591,Amit,customer591@example.com,Amar service niye help dorkar.,Banglish,Other,Low,Open
+592,Rahul,customer592@example.com,Amar service niye help dorkar.,Banglish,Other,Low,Open
+593,Ananya,customer593@example.com,Amar request er update din.,Banglish,Other,Low,Open
+594,Priya,customer594@example.com,Amar service niye help dorkar.,Banglish,Other,Low,Open
+595,Amit,customer595@example.com,Amar service niye help dorkar.,Banglish,Other,Low,Open
+596,Ananya,customer596@example.com,Amar request er update din.,Banglish,Other,Low,Open
+597,Ravi,customer597@example.com,Amar request er update din.,Banglish,Other,Low,Open
+598,Amit,customer598@example.com,Amar ekta general question ache.,Banglish,Other,Low,Open
+599,Priya,customer599@example.com,Amar request er update din.,Banglish,Other,Low,Open
+600,Ravi,customer600@example.com,Amar request er update din.,Banglish,Other,Low,Open
