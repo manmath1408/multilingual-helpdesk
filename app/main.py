@@ -1,4 +1,5 @@
 
+import time
 from pathlib import Path
 
 from fastapi import FastAPI, Request, Form
@@ -9,6 +10,7 @@ from app.database import Base, engine, SessionLocal
 from app.models import Ticket
 from app.services.ticket_processor import process_ticket
 from app.services.reply_generator import generate_reply
+
 
 app = FastAPI(title="Multilingual Helpdesk")
 
@@ -21,6 +23,10 @@ templates = Jinja2Templates(
 Base.metadata.create_all(bind=engine)
 
 
+# --------------------------------
+# CUSTOMER HOME PAGE
+# --------------------------------
+
 @app.get("/")
 def home(request: Request):
     return templates.TemplateResponse(
@@ -30,23 +36,47 @@ def home(request: Request):
     )
 
 
+# --------------------------------
+# CUSTOMER SUBMITS A TICKET
+# --------------------------------
+
 @app.post("/submit-ticket")
 def submit_ticket(
     customer_name: str = Form(..., min_length=2, max_length=100),
     customer_email: str = Form(..., min_length=5, max_length=150),
     message: str = Form(..., min_length=5, max_length=5000)
-
 ):
     db = SessionLocal()
 
     try:
+        # Step 1: Process customer message
+        print("\nStarting ticket processing...")
+
+        start_time = time.perf_counter()
+
         results = process_ticket(message)
+
+        print(
+            "Ticket processing completed in:",
+            round(time.perf_counter() - start_time, 3),
+            "seconds"
+        )
+
+        # Step 2: Generate suggested reply
+        reply_start = time.perf_counter()
 
         suggested_reply = generate_reply(
             results["language"],
             results["category"]
         )
 
+        print(
+            "Reply generation completed in:",
+            round(time.perf_counter() - reply_start, 3),
+            "seconds"
+        )
+
+        # Step 3: Create ticket
         new_ticket = Ticket(
             customer_name=customer_name,
             customer_email=customer_email,
@@ -59,21 +89,55 @@ def submit_ticket(
             status="Open"
         )
 
+        # Step 4: Save ticket in database
+        save_start = time.perf_counter()
+
         db.add(new_ticket)
         db.commit()
+        db.refresh(new_ticket)
 
+        print(
+            "Database save completed in:",
+            round(time.perf_counter() - save_start, 3),
+            "seconds"
+        )
+
+        print("Ticket successfully submitted!")
+        print("Ticket ID:", new_ticket.id)
+
+        # Step 5: Redirect customer to confirmation page
         return RedirectResponse(
-            url="/dashboard",
+            url=f"/ticket-success?ticket_id={new_ticket.id}",
             status_code=303
         )
 
-    except Exception:
+    except Exception as e:
         db.rollback()
+        print("Ticket submission error:", e)
         raise
 
     finally:
         db.close()
 
+
+# --------------------------------
+# CUSTOMER TICKET SUCCESS PAGE
+# --------------------------------
+
+@app.get("/ticket-success")
+def ticket_success(request: Request, ticket_id: int):
+    return templates.TemplateResponse(
+        request=request,
+        name="success.html",
+        context={
+            "ticket_id": ticket_id
+        }
+    )
+
+
+# --------------------------------
+# AGENT SAVES REPLY
+# --------------------------------
 
 @app.post("/update-reply")
 def update_reply(
@@ -99,6 +163,10 @@ def update_reply(
     finally:
         db.close()
 
+
+# --------------------------------
+# AGENT DASHBOARD
+# --------------------------------
 
 @app.get("/dashboard")
 def dashboard(request: Request):
