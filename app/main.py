@@ -32,9 +32,10 @@ def home(request: Request):
 
 @app.post("/submit-ticket")
 def submit_ticket(
-    customer_name: str = Form(...),
-    customer_email: str = Form(...),
-    message: str = Form(...)
+    customer_name: str = Form(..., min_length=2, max_length=100),
+    customer_email: str = Form(..., min_length=5, max_length=150),
+    message: str = Form(..., min_length=5, max_length=5000)
+
 ):
     db = SessionLocal()
 
@@ -77,7 +78,7 @@ def submit_ticket(
 @app.post("/update-reply")
 def update_reply(
     ticket_id: int = Form(...),
-    agent_reply: str = Form(...)
+    agent_reply: str = Form(..., min_length=1, max_length=5000)
 ):
     db = SessionLocal()
 
