@@ -16,7 +16,15 @@ class Ticket(Base):
     language = Column(String(30), default="Unknown")
     category = Column(String(50), default="Unclassified")
     priority = Column(String(20), default="Unassigned")
-
+    assigned_team = Column(
+        String(100),
+        default="General Support Team"
+        
+    )
+    suggested_reply = Column(Text, default="")
     status = Column(String(20), default="Open")
 
-    created_at = Column(DateTime(timezone=True), server_default=func.now())
+    created_at = Column(
+        DateTime(timezone=True),
+        server_default=func.now()
+    )

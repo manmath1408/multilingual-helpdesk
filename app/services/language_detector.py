@@ -1,49 +1,44 @@
 
 import re
+import unicodedata
 
 
 def detect_language(text):
-    """
-    Detect the language/script of a customer support message.
-    """
 
     if not text or not text.strip():
         return "Unknown"
 
-    # Count characters from different writing systems
-    devanagari_count = sum(
-        '\u0900' <= char <= '\u097F' for char in text
-    )
+    devanagari_count = 0
+    bengali_count = 0
 
-    bengali_count = sum(
-        '\u0980' <= char <= '\u09FF' for char in text
-    )
+    for char in text:
+        name = unicodedata.name(char, "")
 
-    # Detect Hindi written in Devanagari script
-    if devanagari_count > 0 and bengali_count == 0:
-        return "Hindi"
+        # Ignore punctuation such as the shared danda symbol
+        if name.startswith("DEVANAGARI") and "DANDA" not in name:
+            devanagari_count += 1
 
-    # Detect Bangla written in Bengali script
+        elif name.startswith("BENGALI"):
+            bengali_count += 1
+
     if bengali_count > 0 and devanagari_count == 0:
         return "Bangla"
 
-    # If both scripts appear, avoid guessing
-    if devanagari_count > 0 and bengali_count > 0:
+    if devanagari_count > 0 and bengali_count == 0:
+        return "Hindi"
+
+    if bengali_count > 0 and devanagari_count > 0:
         return "Unknown"
 
-    # Convert text into lowercase words
     words = re.findall(r"[a-z]+", text.lower())
 
-    # Common Romanised Hindi words
     hindi_words = {
         "mera", "meri", "mere", "hai", "hain",
         "nahi", "nahin", "mujhe", "kya", "kaise",
-        "gaya", "gayi", "ho", "raha", "rahi",
-        "kar", "pa", "sakta", "sakti", "chahiye",
-        "bhai", "kripya", "aap", "account"
+        "gaya", "gayi", "raha", "rahi", "chahiye",
+        "kripya", "aap", "sakta", "sakti"
     }
 
-    # Common Romanised Bangla words
     bangla_words = {
         "amar", "ami", "apni", "taka", "hoyeche",
         "hocche", "korun", "korchi", "parchi",
@@ -54,7 +49,6 @@ def detect_language(text):
     hindi_score = sum(word in hindi_words for word in words)
     bangla_score = sum(word in bangla_words for word in words)
 
-    # Identify Romanised languages
     if hindi_score > bangla_score and hindi_score > 0:
         return "Hinglish"
 
@@ -64,24 +58,4 @@ def detect_language(text):
     if hindi_score == bangla_score and hindi_score > 0:
         return "Unknown"
 
-    # Default for ordinary Latin-script messages
     return "English"
-
-
-# Test the language detector
-if __name__ == "__main__":
-
-    test_messages = [
-        "My payment failed",
-        "मेरा पेमेंट फेल हो गया",
-        "Mera payment fail ho gaya",
-        "আমার পেমেন্ট ব্যর্থ হয়েছে",
-        "Amar payment fail hoyeche"
-    ]
-
-    for message in test_messages:
-        language = detect_language(message)
-
-        print("Message:", message)
-        print("Detected language:", language)
-        print("-" * 40)

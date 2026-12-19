@@ -1,5 +1,4 @@
 
-
 from pathlib import Path
 
 from fastapi import FastAPI, Request, Form
@@ -8,18 +7,17 @@ from fastapi.responses import RedirectResponse
 
 from app.database import Base, engine, SessionLocal
 from app.models import Ticket
+from app.services.ticket_processor import process_ticket
+from app.services.reply_generator import generate_reply
 
-# First create the FastAPI application
 app = FastAPI(title="Multilingual Helpdesk")
 
-# Then configure templates
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 templates = Jinja2Templates(
     directory=str(BASE_DIR / "templates")
 )
 
-# Create database tables
 Base.metadata.create_all(bind=engine)
 
 
@@ -41,17 +39,59 @@ def submit_ticket(
     db = SessionLocal()
 
     try:
+        results = process_ticket(message)
+
+        suggested_reply = generate_reply(
+            results["language"],
+            results["category"]
+        )
+
         new_ticket = Ticket(
             customer_name=customer_name,
             customer_email=customer_email,
-            message=message
+            message=message,
+            language=results["language"],
+            category=results["category"],
+            priority=results["priority"],
+            assigned_team=results["assigned_team"],
+            suggested_reply=suggested_reply,
+            status="Open"
         )
 
         db.add(new_ticket)
         db.commit()
 
         return RedirectResponse(
-            url="/",
+            url="/dashboard",
+            status_code=303
+        )
+
+    except Exception:
+        db.rollback()
+        raise
+
+    finally:
+        db.close()
+
+
+@app.post("/update-reply")
+def update_reply(
+    ticket_id: int = Form(...),
+    agent_reply: str = Form(...)
+):
+    db = SessionLocal()
+
+    try:
+        ticket = db.query(Ticket).filter(
+            Ticket.id == ticket_id
+        ).first()
+
+        if ticket:
+            ticket.suggested_reply = agent_reply
+            db.commit()
+
+        return RedirectResponse(
+            url="/dashboard",
             status_code=303
         )
 
@@ -59,7 +99,6 @@ def submit_ticket(
         db.close()
 
 
-# Agent dashboard
 @app.get("/dashboard")
 def dashboard(request: Request):
     db = SessionLocal()
